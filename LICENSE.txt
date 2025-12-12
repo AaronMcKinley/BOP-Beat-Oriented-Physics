@@ -1,0 +1,8 @@
+Copyright (c) 2025 [Your Name]
+
+All Rights Reserved.
+
+This repository is publicly viewable for reference only.  
+No part of this repository, including code, assets, or documentation, may be copied, modified, redistributed, or used in any way without explicit written permission from the author.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
