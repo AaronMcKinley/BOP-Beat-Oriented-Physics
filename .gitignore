@@ -2,3 +2,5 @@ frames/
 *.pyc
 __pycache__/
 cradles.mp3
+cradles.wav
+assets/
